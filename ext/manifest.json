@@ -3,7 +3,7 @@
   "name": "TableSnap — Export HTML Tables to CSV, Excel & JSON",
   "short_name": "TableSnap",
   "version": "1.0.0",
-  "description": "Detect any HTML table on a webpage, highlight it live, and export cleanly to CSV (Excel-ready UTF-8), Google Sheets (TSV), or JSON in one click.",
+  "description": "Detect any HTML table on a webpage, highlight it live, and export cleanly to CSV (Excel UTF-8), Google Sheets, or JSON.",
   "permissions": [
     "activeTab",
     "scripting"
