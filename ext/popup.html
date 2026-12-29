@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TableSnap</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <span class="mark">⊞</span>
+      <div>
+        <div class="title">TableSnap</div>
+        <div class="sub">Export tables to CSV, Sheets &amp; JSON</div>
+      </div>
+    </div>
+    <button id="refreshBtn" class="icon-btn" title="Rescan page">↻</button>
+  </header>
+
+  <main id="content" class="content">
+    <div id="status" class="status">Scanning active tab for tables…</div>
+    <div id="tableList" class="list"></div>
+  </main>
+
+  <footer class="ftr">
+    <label class="opt">
+      <input type="checkbox" id="bomToggle" checked />
+      <span>Excel UTF-8 BOM (fixes accents)</span>
+    </label>
+    <div class="links">
+      <a href="https://wallandavid.itch.io/freelancer-small-business-financial-kit-3-in-1-excel-sheets" target="_blank" rel="noopener">Excel Kits</a>
+      <span>·</span>
+      <a href="https://apify.com/wallandavid/brazil-cnpj-pj-lookup" target="_blank" rel="noopener">Bulk APIs</a>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script src="export_utils.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
