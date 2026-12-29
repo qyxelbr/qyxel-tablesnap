@@ -37,4 +37,4 @@ Built for analysts, developers, researchers, and solo founders who work with web
   `Required to read visible HTML <table> elements in the active tab and temporarily highlight the hovered table so the user knows which table they are exporting.`
 - **Remote Code:** `No, I am not using Remote code`
 - **Data Usage:** `Does not collect or transmit any user data` (check all 3 certifications)
-- **Privacy Policy URL:** `https://wallandavid.github.io/qyxel-tablesnap/`
+- **Privacy Policy URL:** `https://qyxelbr.github.io/qyxel-tablesnap/`
